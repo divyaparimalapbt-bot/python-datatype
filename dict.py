@@ -1,0 +1,9 @@
+product={
+    'pid':101,
+    'pname':'mp',
+    'price':30
+}
+product['pid']
+product['pname']
+product['price']
+product['quantity']
